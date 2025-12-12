@@ -13,7 +13,7 @@ import matplotlib.pyplot as plt
 from mpl_toolkits.mplot3d.axes3d import Axes3D
 with st.sidebar:
     escolha = option_menu(
-        "Menu", ["Iniciar","Editar","População","Guardar","Enviar",],
+        "Menu", ["Iniciar","Editar","População","Equação","Enviar",],
         menu_icon="cast",
         icons=["house", "bar-chart", "search", "graph-up-arrow"],
         default_index=0
@@ -56,8 +56,8 @@ if escolha == "Editar":
     st.pyplot(fig)
     st.write(x)
     
-if escolha == "Guardar":
-    st.title("Hello Dos Santos!")
+if escolha == "Equação":
+    st.title("Equação Quadratica!")
     a =  st.slider("Satisfação",min_value=-4,max_value=4,value=1, step=1)
     x =np.linspace(-4,4,100)
     y1 = a*(x+1)*(x-1)
@@ -70,4 +70,5 @@ if escolha == "Guardar":
     
     
 if escolha == "Enviar":
+
     st.title("Enviar email")
